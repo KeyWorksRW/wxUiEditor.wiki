@@ -1,0 +1,1 @@
+Support for [wxPerl 3.0](https://github.com/sciurius/wxPerl) is underway, and should be full available in the 1.3 release.

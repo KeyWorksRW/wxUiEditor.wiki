@@ -2,4 +2,4 @@
 
 - [[Home]]
 - **Languages**
-    - [[wxRuby]]
+    - [[wxRuby3]]

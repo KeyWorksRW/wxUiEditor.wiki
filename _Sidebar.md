@@ -4,3 +4,4 @@
 - **Languages**
     - [[wxRuby3]]
         - [[wxRuby3 installation]]
+    - [[wxPython]]

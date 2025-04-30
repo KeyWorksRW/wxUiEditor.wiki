@@ -3,7 +3,8 @@
 - [[Home]]
 - **Languages**
     - [[wxRuby3]]
-        - [[wxRuby3 installation]]
+        - [[wxRuby3 Installation]]
+        - [[wxRuby: Sample Program]]
     - [[wxPython]]
-        - [[wxPython installation]]
+        - [[wxPython Installation]]
     - [[wxPerl]]

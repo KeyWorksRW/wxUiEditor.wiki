@@ -9,3 +9,4 @@
         - [[wxPython Installation]]
         - [[wxPython: Sample Program]]
     - [[wxPerl]]
+        - [[wxPerl: Sample Program]]

@@ -5,3 +5,4 @@
     - [[wxRuby3]]
         - [[wxRuby3 installation]]
     - [[wxPython]]
+        - [[wxPython installation]]

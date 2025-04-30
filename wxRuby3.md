@@ -1,0 +1,1 @@
+wxUiEditor can generate code for wxRuby3 version 1.5.3 and later.

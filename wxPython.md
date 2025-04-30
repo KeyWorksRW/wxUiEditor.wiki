@@ -1,0 +1,1 @@
+wxUiEditor can generate code for wxPython version 4 and later.

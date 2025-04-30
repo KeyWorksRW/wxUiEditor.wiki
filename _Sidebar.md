@@ -7,4 +7,5 @@
         - [[wxRuby: Sample Program]]
     - [[wxPython]]
         - [[wxPython Installation]]
+        - [[wxPython: Sample Program]]
     - [[wxPerl]]

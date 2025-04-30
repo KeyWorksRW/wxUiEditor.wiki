@@ -14,7 +14,7 @@ After this comment block, enter the following code and then save the file.
 ```Ruby
 class App < Wx::App
   def on_init
-    frame = MainFrame.new(nil, Wx::ID_ANY, 'My Ruby Application', Wx::Point.new(1536, -1))
+    frame = MainFrame.new(nil, Wx::ID_ANY, 'My Ruby Application', Wx::Point.new(512, -1))
     frame.show
     set_top_window(frame)
     true

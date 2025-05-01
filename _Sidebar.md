@@ -10,3 +10,5 @@
         - [[wxPython: Sample Program]]
     - [[wxPerl]]
         - [[wxPerl: Sample Program]]
+- **C++ tips**
+    - [[C++ Event Binding with lambdas]]
